@@ -61,7 +61,7 @@
     "hugo-extended": "0.166.0",
     "link-cache": "0.6.0",
     "postcss-cli": "12.0.0",
-    "rtlcss": "4.3.0",
+    "rtlcss": "4.4.0",
     "sass-embedded": "1.108.2"
   },
   "optionalDependencies": {
