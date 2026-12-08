@@ -20,10 +20,10 @@ templating this repo and previewing the result.
 ## Running the website locally
 
 Install the [prerequisites][]: Node.js and npm (minimum versions enforced at
-install time), plus Go and Git. Hugo itself comes from the pinned
-[hugo-extended][] npm package. On Windows, npm scripts run under Bash (which
-ships with [Git for Windows](https://gitforwindows.org/)): make sure `bash` is
-on your `PATH`.
+install time), plus Go and Git. Hugo itself comes with the install below. On
+Windows, npm scripts run under Bash (which ships with
+[Git for Windows](https://gitforwindows.org/)): make sure `bash` is on your
+`PATH`.
 
 From the repo root folder, install the site's dependencies:
 
@@ -31,9 +31,10 @@ From the repo root folder, install the site's dependencies:
 npm run install:safe
 ```
 
-This performs a clean, script-free install of the pinned dependencies; the Hugo
-binary self-installs at first use. For dependency management (lockfile,
-generated theme manifest, Hugo updates), see the [maintainer notes][].
+This performs a clean, script-free install of the pinned dependencies, then gets
+the Hugo version pinned in `.hvm`, downloading it only when your machine has
+none. For dependency management (lockfile, generated theme manifest, Hugo
+updates), see the [maintainer notes][].
 
 Then run:
 
@@ -41,9 +42,9 @@ Then run:
 npm run serve
 ```
 
-Run Hugo through the npm scripts, as above: they put the [Dart Sass][] `sass`
-CLI from `node_modules` on the `PATH`; a direct `hugo` invocation fails without
-it.
+Run Hugo through the npm scripts, as above: they run the pinned Hugo and put the
+[Dart Sass][] `sass` CLI from `node_modules` on the `PATH`; a direct `hugo`
+invocation fails without it.
 
 ## Troubleshooting
 
@@ -53,7 +54,6 @@ For build and preview problems, see the user guide's [prerequisites][] and
 [Dart Sass]:
   https://www.docsy.dev/docs/get-started/docsy-as-module/installation-prerequisites/#install-dart-sass
 [Docsy user guide]: https://docsy.dev/docs
-[hugo-extended]: https://www.npmjs.com/package/hugo-extended
 [Docsy]: https://github.com/docsy/docsy
 [maintainer notes]: CONTRIBUTING.md#maintainer-notes
 [example.docsy.dev]: https://example.docsy.dev
