@@ -58,7 +58,7 @@
   "devDependencies": {
     "autoprefixer": "10.7.0",
     "cross-env": "10.1.0",
-    "docsy": "github:docsy/docsy#7aaf39ddd34f7656eb60b111b64e2074e3f4322a",
+    "docsy": "github:chalin/docsy#a08fb3b820272500b8125abf73a2ea1b8170a5ef",
     "link-cache": "0.6.0",
     "postcss-cli": "12.0.0",
     "rtlcss": "4.3.0",
