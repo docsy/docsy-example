@@ -14,6 +14,9 @@ requirements, and the action-bump merge checks, see Docsy's [Dependency
 updates][]. What differs here:
 
 - The `gomod` manager is disabled; Docsy is [updated manually](#upgrade-docsy).
+- `@docsy/site-tools`, the source of the pinned-Hugo scripts, is not on npm yet:
+  `package.json` pins a commit of [its repo][site-tools]. To move the pin, set
+  the commit there, then run `npm install` to update the lockfile.
 - `packages/hugoautogen` is regenerated from the theme, reverting any direct
   Bootstrap or Font Awesome bump. If a security PR bumps them directly, route
   the fix through a [Docsy update](#upgrade-docsy).
@@ -127,6 +130,7 @@ cache][]. What differs here:
 [officially supported version]: https://main--docsydocs.netlify.app/project/about/maintainer-notes/#official-hugo-version
 [Pinned Hugo]: https://main--docsydocs.netlify.app/project/build/hugo/
 [permission model]: https://gohugo.io/configuration/security/#nodepermissionsallowread
+[site-tools]: https://github.com/docsy/site-tools
 [workflow security analysis]: https://main--docsydocs.netlify.app/project/about/maintainer-notes/#workflow-security-analysis
 <!-- prettier-ignore-end -->
 
