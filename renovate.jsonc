@@ -29,13 +29,9 @@
       "branchTopic": "{{{depNameSanitized}}}-{{{newDigest}}}",
     },
     {
-      "matchPackageNames": ["hugo-extended"],
-      "enabled": false,
-    },
-    {
       "matchPackageNames": ["bootstrap", "@fortawesome/fontawesome-free"],
       "enabled": false,
     },
   ],
-  // cSpell:ignore datasource hugo fortawesome fontawesome
+  // cSpell:ignore datasource fortawesome fontawesome
 }

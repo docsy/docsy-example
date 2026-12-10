@@ -258,7 +258,6 @@ module:
   # Uncomment the next line to build and serve using local docsy clone declared in the named Hugo workspace:
   # workspace: docsy.work
   hugoVersion:
-    extended: true
     min: 0.160.1
   imports:
     - path: github.com/docsy/docsy/theme
