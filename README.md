@@ -20,8 +20,9 @@ templating this repo and previewing the result.
 ## Running the website locally
 
 Install the [prerequisites][]: Node.js and npm (minimum versions enforced at
-install time), plus Go and Git. Hugo itself comes with the install below. On
-Windows, npm scripts run under Bash (which ships with
+install time), plus Go and Git. Hugo itself comes with the install below; for
+what that install needs from your system, see [hugo-gh-installer][]. On Windows,
+npm scripts run under Bash (which ships with
 [Git for Windows](https://gitforwindows.org/)): make sure `bash` is on your
 `PATH`.
 
@@ -58,6 +59,7 @@ For build and preview problems, see the user guide's [prerequisites][] and
 [maintainer notes]: CONTRIBUTING.md#maintainer-notes
 [example.docsy.dev]: https://example.docsy.dev
 [Hugo theme module]: https://gohugo.io/hugo-modules/
+[hugo-gh-installer]: https://github.com/docsy/hugo-gh-installer
 [Netlify]: https://netlify.com
 [prerequisites]:
   https://www.docsy.dev/docs/get-started/docsy-as-module/installation-prerequisites/
