@@ -20,10 +20,11 @@ templating this repo and previewing the result.
 ## Running the website locally
 
 Install the [prerequisites][]: Node.js and npm (minimum versions enforced at
-install time), plus Go and Git. Hugo itself comes from the pinned
-[hugo-extended][] npm package. On Windows, npm scripts run under Bash (which
-ships with [Git for Windows](https://gitforwindows.org/)): make sure `bash` is
-on your `PATH`.
+install time), plus Go and Git. Hugo itself comes with the install below; for
+what that install needs from your system, see [hugo-gh-installer][]. On Windows,
+npm scripts run under Bash (which ships with
+[Git for Windows](https://gitforwindows.org/)): make sure `bash` is on your
+`PATH`.
 
 From the repo root folder, install the site's dependencies:
 
@@ -31,9 +32,10 @@ From the repo root folder, install the site's dependencies:
 npm run install:safe
 ```
 
-This performs a clean, script-free install of the pinned dependencies; the Hugo
-binary self-installs at first use. For dependency management (lockfile,
-generated theme manifest, Hugo updates), see the [maintainer notes][].
+This performs a clean, script-free install of the pinned dependencies, then gets
+the pinned Hugo version from Hugo's GitHub releases. For dependency management
+(lockfile, generated theme manifest, Hugo updates), see the [maintainer
+notes][].
 
 Then run:
 
@@ -53,11 +55,11 @@ For build and preview problems, see the user guide's [prerequisites][] and
 [Dart Sass]:
   https://www.docsy.dev/docs/get-started/docsy-as-module/installation-prerequisites/#install-dart-sass
 [Docsy user guide]: https://docsy.dev/docs
-[hugo-extended]: https://www.npmjs.com/package/hugo-extended
 [Docsy]: https://github.com/docsy/docsy
 [maintainer notes]: CONTRIBUTING.md#maintainer-notes
 [example.docsy.dev]: https://example.docsy.dev
 [Hugo theme module]: https://gohugo.io/hugo-modules/
+[hugo-gh-installer]: https://github.com/docsy/hugo-gh-installer
 [Netlify]: https://netlify.com
 [prerequisites]:
   https://www.docsy.dev/docs/get-started/docsy-as-module/installation-prerequisites/

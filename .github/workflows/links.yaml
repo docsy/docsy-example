@@ -34,9 +34,7 @@ jobs:
           node-version-file: .nvmrc
           cache: npm
 
-      # Scripts on: the one automated install that evaluates allowScripts
-      # (CONTRIBUTING.md#install-configuration).
-      - run: npm ci
+      - run: npm run install:safe
 
       - name: Regenerate generated files (drift-check input)
         run: npm run update:docsy:pack
