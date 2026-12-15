@@ -11,6 +11,9 @@
   "workspaces": [
     "packages/hugoautogen"
   ],
+  "config": {
+    "hugo": "0.166.0"
+  },
   "scripts": {
     "_build": "npm run _hugo-dev --",
     "_check:format": "prettier --check .",
@@ -20,12 +23,12 @@
     "_get:docsy": "hugo mod get github.com/docsy/docsy/theme@v$npm_package_version",
     "_hugo-dev": "npm run _hugo -- -e dev --logLevel info -DFE",
     "_hugo": "hugo --cleanDestinationDir",
+    "_install:hugo": "hugo-gh-installer",
     "_is:clean": "bash -c 'o=$(git status --porcelain -uall) && { echo \"$o\"; [ -z \"$o\" ]; }'",
     "_local": "cross-env HUGO_MODULE_WORKSPACE=docsy.work",
     "_netlify:prepare": "npm run -s _is:clean && npm run install:safe && npm run -s _is:clean",
     "_serve": "npm run _hugo-dev -- --minify serve --renderToMemory",
     "_update:docsy:post": "hugo mod tidy && npm run update:docsy:pack",
-    "approve:hugo": "npm run install:safe && npm approve-scripts --allow-scripts-pin hugo-extended && npm run update:docsy:pack",
     "build:preview": "npm run _hugo-dev -- --minify --baseURL \"${DEPLOY_PRIME_URL:-/}\"",
     "build:production": "npm run _hugo -- --minify",
     "build": "cross-env npm run _build -- --baseURL \"${BASE_URL:-http://localhost}\"",
@@ -38,7 +41,9 @@
     "fix:format": "npm run _check:format -- --write",
     "fix:link-cache": "npm run check:links --",
     "fix": "npm run fix:format",
-    "install:safe": "npm ci --ignore-scripts",
+    "hugo": "hugo",
+    "install:hugo": "npm run -s _install:hugo -- $npm_package_config_hugo",
+    "install:safe": "npm ci --ignore-scripts && npm run install:hugo",
     "link-cache": "link-cache",
     "local": "npm run _local -- npm run",
     "make:public": "git init -b main public",
@@ -48,17 +53,18 @@
     "test-only": "npm run check:links && npm run test:site",
     "test:site": "node --test 'tests/**/*.test.mjs'",
     "test": "npm run test-and-fix",
+    "uninstall:hugo": "rm -f node_modules/.bin/hugo node_modules/.bin/hugo.exe",
     "update:docsy:main": "hugo mod get -u github.com/docsy/docsy/theme@main && npm run _update:docsy:post",
     "update:docsy:mod": "hugo mod get -u github.com/docsy/docsy/theme && npm run _update:docsy:post",
     "update:docsy:pack": "hugo mod npm pack && npm pkg set 'name=\"@docsy/hugoautogen\"' private=true --json --prefix packages/hugoautogen && npm install --ignore-scripts",
     "update:main": "npm run update:packages && npm run update:docsy:main",
-    "update:packages": "npm-check-updates -u -x hugo-extended",
+    "update:packages": "npm-check-updates -u",
     "update": "npm run update:packages && npm run update:docsy:mod"
   },
   "devDependencies": {
+    "@docsy/hugo-gh-installer": "github:docsy/hugo-gh-installer#v0.1.0",
     "autoprefixer": "10.7.1",
     "cross-env": "10.1.0",
-    "hugo-extended": "0.166.0",
     "link-cache": "0.6.1",
     "postcss-cli": "12.0.0",
     "rtlcss": "4.4.0",
@@ -68,16 +74,12 @@
     "npm-check-updates": "23.1.1",
     "prettier": "3.10.2"
   },
-  "overrides": {
-    "adm-zip": "^0.6.1"
-  },
   "engines": {
     "node": ">=24",
     "npm": ">=11.18.0"
   },
   "allowScripts": {
-    "@parcel/watcher": false,
-    "hugo-extended@0.166.0": true
+    "@parcel/watcher": false
   },
   "private": true,
   "prettier": {
