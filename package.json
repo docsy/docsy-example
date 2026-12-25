@@ -12,7 +12,7 @@
     "packages/hugoautogen"
   ],
   "config": {
-    "hugo": "0.166.0"
+    "hugo": "0.173.1"
   },
   "scripts": {
     "_build": "npm run _hugo-dev --",
