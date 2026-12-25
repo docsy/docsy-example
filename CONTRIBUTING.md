@@ -43,8 +43,12 @@ resolves and may rewrite the lock.
 
 ### Install configuration
 
-`.npmrc` follows Docsy's, minus the `@docsy:registry` pin: this repo publishes
-no packages.
+`.npmrc` follows Docsy's, minus two settings:
+
+- The `@docsy:registry` pin: this repo publishes no packages.
+- `ignore-scripts`: a site made from this template shouldn't have it imposed.
+  Since `install:safe` skips install scripts, CI checks them against
+  `allowScripts` in a step of its own.
 
 ### Upgrade Docsy
 
