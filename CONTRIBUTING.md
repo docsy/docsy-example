@@ -47,8 +47,6 @@ resolves and may rewrite the lock.
 
 - The `@docsy:registry` pin: this repo publishes no packages.
 - `ignore-scripts`: a site made from this template shouldn't have it imposed.
-  Since `install:safe` skips install scripts, CI checks them against
-  `allowScripts` in a step of its own.
 
 ### Upgrade Docsy
 
