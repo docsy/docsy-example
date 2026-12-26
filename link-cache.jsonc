@@ -469,6 +469,11 @@
     "when": "2026-06-29T20:09:03Z",
     "via": "lychee",
   },
+  "https://www.docsy.dev/docs/get-started/docsy-as-module/installation-prerequisites/": {
+    "result": 200,
+    "when": "2026-12-25T21:43:20Z",
+    "via": "lychee",
+  },
   "https://www.netlify.com/": {
     "result": 200,
     "when": "2026-06-29T20:09:03Z",

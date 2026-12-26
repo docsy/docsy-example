@@ -117,19 +117,19 @@ cache][]. What differs here:
 
 <!-- prettier-ignore-start -->
 [alternate dashboard]: https://app.netlify.com/sites/goldydocs/deploys
-[consumer-site test procedure]: https://main--docsydocs.netlify.app/project/about/maintainer-notes/#consumer-site-test
+[consumer-site test procedure]: https://main--docsydocs.netlify.app/project/release/consumer-site-test/
 [contribution guidelines]: https://main--docsydocs.netlify.app/docs/contributing/
-[Dependency updates]: https://main--docsydocs.netlify.app/project/about/maintainer-notes/#dependency-updates
+[Dependency updates]: https://main--docsydocs.netlify.app/project/build/dependencies/#dependency-updates
 [deploys]: https://app.netlify.com/sites/docsy-example/deploys
 [Docsy]: https://github.com/docsy/docsy
 [Hugo workspace]: https://gohugo.io/configuration/module/#top-level-settings
-[Link checking and the link cache]: https://main--docsydocs.netlify.app/project/about/maintainer-notes/#link-checking-and-the-link-cache
+[Link checking and the link cache]: https://main--docsydocs.netlify.app/project/quality/link-checking/
 [main ruleset]: https://github.com/docsy/docsy-example/rules/23697395
-[Merge requirements]: https://main--docsydocs.netlify.app/project/about/maintainer-notes/#merge-requirements
-[officially supported version]: https://main--docsydocs.netlify.app/project/about/maintainer-notes/#official-hugo-version
-[Pinned Hugo]: https://main--docsydocs.netlify.app/project/build/hugo/
+[Merge requirements]: https://main--docsydocs.netlify.app/project/build/git-repo/#merge-requirements
+[officially supported version]: https://main--docsydocs.netlify.app/project/build/hugo/#official-hugo-version
+[Pinned Hugo]: https://main--docsydocs.netlify.app/project/build/hugo/#pinned-hugo
 [permission model]: https://gohugo.io/configuration/security/#nodepermissionsallowread
-[workflow security analysis]: https://main--docsydocs.netlify.app/project/about/maintainer-notes/#workflow-security-analysis
+[workflow security analysis]: https://main--docsydocs.netlify.app/project/build/ci-cd/#workflow-security-analysis
 <!-- prettier-ignore-end -->
 
 <!-- cSpell:ignore hugo docsy -->

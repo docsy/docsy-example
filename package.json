@@ -12,7 +12,7 @@
     "packages/hugoautogen"
   ],
   "config": {
-    "hugo": "0.166.0"
+    "hugo": "0.173.1"
   },
   "scripts": {
     "_build": "npm run _hugo-dev --",
@@ -48,7 +48,7 @@
     "local": "npm run _local -- npm run",
     "make:public": "git init -b main public",
     "seq": "bash -c 'for cmd in \"$@\"; do npm run $cmd || exit 1; done' - ",
-    "serve": "npm run _serve",
+    "serve": "npm run _serve --",
     "test-and-fix": "npm run fix && npm run test-only",
     "test-only": "npm run check:links && npm run test:site",
     "test:site": "node --test 'tests/**/*.test.mjs'",

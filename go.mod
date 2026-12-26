@@ -2,4 +2,4 @@ module github.com/docsy/docsy-example
 
 go 1.12
 
-require github.com/docsy/docsy/theme v0.18.1 // indirect
+require github.com/docsy/docsy/theme v0.19.0 // indirect

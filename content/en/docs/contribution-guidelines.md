@@ -74,21 +74,30 @@ Docsy has a shortcut for you:
 If you want to run your own local Hugo server to preview your changes as you
 work:
 
-1. Follow the instructions in [Getting started](/docs/getting-started) to
-   install Hugo and any other tools you need. You'll need at least **Hugo
-   version 0.146.0** (we recommend using the most recent available version), and
-   it must be the **extended** version, which supports SCSS.
-1. Fork the [Goldydocs repo](https://github.com/docsy/docsy-example) into your
-   own project, then create a local copy using `git clone`.
+1. Install the
+   [prerequisites](https://www.docsy.dev/docs/get-started/docsy-as-module/installation-prerequisites/):
+   Node.js and npm, Go, and Git; on Windows, also Bash on your `PATH`. Skip the
+   page's other tools: the install step below provides them.
+1. Fork the [Goldydocs repo](https://github.com/docsy/docsy-example) on GitHub,
+   then clone your fork, replacing _`GITHUB_USERNAME`_ with your GitHub
+   username:
 
    ```sh
-   git clone --branch v0.12.0 --depth 1 https://github.com/docsy/docsy-example.git
+   git clone https://github.com/GITHUB_USERNAME/docsy-example.git
+   cd docsy-example
    ```
 
-1. Run `hugo server` in the site root directory. By default your site will be
-   available at http://localhost:1313/. Now that you're serving your site
-   locally, Hugo will watch for changes to the content and automatically refresh
-   your site.
+1. Install the site's dependencies, then serve the site:
+
+   ```sh
+   npm run install:safe
+   npm run serve
+   ```
+
+   By default your site will be available at http://localhost:1313/. Now that
+   you're serving your site locally, Hugo will watch for changes to the content
+   and automatically refresh your site.
+
 1. Continue with the usual GitHub workflow to edit files, commit them, push the
    changes up to your fork, and create a pull request.
 
