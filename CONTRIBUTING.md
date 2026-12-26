@@ -117,7 +117,7 @@ cache][]. What differs here:
 
 <!-- prettier-ignore-start -->
 [alternate dashboard]: https://app.netlify.com/sites/goldydocs/deploys
-[consumer-site test procedure]: https://main--docsydocs.netlify.app/project/about/maintainer-notes/#consumer-site-test
+[consumer-site test procedure]: https://main--docsydocs.netlify.app/project/release/consumer-site-test/
 [contribution guidelines]: https://main--docsydocs.netlify.app/docs/contributing/
 [Dependency updates]: https://main--docsydocs.netlify.app/project/build/dependencies/#dependency-updates
 [deploys]: https://app.netlify.com/sites/docsy-example/deploys
