@@ -17,6 +17,9 @@ To create your own site from this project, follow [Start with a prepopulated
 site][template-guide] in the Docsy user guide, which walks through cloning or
 templating this repo and previewing the result.
 
+Your site inherits this repo's npm settings: review [`.npmrc`](.npmrc), which
+says what each one does, and keep the ones you want.
+
 ## Running the website locally
 
 Install the [prerequisites][]: Node.js and npm (minimum versions enforced at
