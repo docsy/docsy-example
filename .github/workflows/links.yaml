@@ -37,6 +37,8 @@ jobs:
       - run: npm run install:safe
 
       # install:safe skips install scripts, and with them the allowScripts check.
+      # Keep this step after it: npm finds some scripts only in node_modules. The
+      # flags hold whatever .npmrc sets.
       - name: Fail on an install script that nobody reviewed
         run: npm ci --dry-run --strict-allow-scripts --ignore-scripts=false
 
