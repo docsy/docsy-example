@@ -1,5 +1,5 @@
-# Workflow security analysis with zizmor. Maintainer notes:
-# https://main--docsydocs.netlify.app/project/about/maintainer-notes/#workflow-security-analysis
+# Workflow security analysis with zizmor. For details, see
+# https://main--docsydocs.netlify.app/project/build/ci-cd/#workflow-security-analysis
 
 name: zizmor
 
