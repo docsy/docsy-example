@@ -56,7 +56,7 @@
     "uninstall:hugo": "hugo-gh-installer --uninstall",
     "update:docsy:main": "hugo mod get -u github.com/docsy/docsy/theme@main && npm run _update:docsy:post",
     "update:docsy:mod": "hugo mod get -u github.com/docsy/docsy/theme && npm run _update:docsy:post",
-    "update:docsy:pack": "hugo mod npm pack && npm pkg set 'name=\"@docsy/hugoautogen\"' private=true --json --prefix packages/hugoautogen && npm install --ignore-scripts",
+    "update:docsy:pack": "hugo mod npm pack && npm pkg set 'name=\"@docsy/hugoautogen\"' private=true --json --prefix packages/hugoautogen && npm install --ignore-scripts --package-lock-only && npm run install:safe",
     "update:main": "npm run update:packages && npm run update:docsy:main",
     "update:packages": "npm-check-updates -u",
     "update": "npm run update:packages && npm run update:docsy:mod"
