@@ -76,8 +76,8 @@ work:
 
 1. Install the
    [prerequisites](https://www.docsy.dev/docs/get-started/docsy-as-module/installation-prerequisites/):
-   Node.js and npm, Go, and Git. Skip the page's other tools: the install step
-   below provides them.
+   Node.js and npm, Go, and Git; on Windows, also Bash on your `PATH`. Skip the
+   page's other tools: the install step below provides them.
 1. Fork the [Goldydocs repo](https://github.com/docsy/docsy-example) on GitHub,
    then clone your fork, replacing _`GITHUB_USERNAME`_ with your GitHub
    username:
